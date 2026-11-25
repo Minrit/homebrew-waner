@@ -32,8 +32,8 @@
 # and a cask uninstall/zap must not silently delete a user's memory or
 # credentials.
 cask "waner" do
-  version "0.72.0"
-  sha256 "79ec6febdc388b15426b030b25d131bef5cc481fc26fcdf619030da317e4d485"
+  version "0.72.8"
+  sha256 "bc2ab33b1b4d135a486f21bbf9d82ad2bf8af6b0c471043582000bdb1d156813"
 
   url "https://download.doushangmin.cn/installer/waner/#{version}/waner-v#{version}-aarch64-apple-darwin.dmg"
   name "婉儿 (Waner)"
@@ -71,7 +71,6 @@ cask "waner" do
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-profile.1"
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-provider.1"
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-query.1"
-  manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-registry.1"
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-reset.1"
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-routines.1"
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-run.1"
@@ -79,7 +78,6 @@ cask "waner" do
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-skills.1"
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-status.1"
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-thread.1"
-  manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-tool.1"
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-tools.1"
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-tui.1"
   manpage "#{appdir}/婉儿.app/Contents/Resources/share/man/man1/waner-update.1"
