@@ -32,8 +32,8 @@
 # and a cask uninstall/zap must not silently delete a user's memory or
 # credentials.
 cask "waner" do
-  version "0.73.13"
-  sha256 "6991a52dde41c08bf9736035e9576c428c285c680938a0628570666d143ef057"
+  version "0.73.14"
+  sha256 "6902b986253c521009d891d5fe69cf90ccc2f362f82aed1bbe2157c00cece33b"
 
   url "https://download.doushangmin.cn/installer/waner/#{version}/waner-v#{version}-aarch64-apple-darwin.dmg"
   name "婉儿 (Waner)"
